@@ -2,23 +2,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Counter App</title>
+  <title>Smart Counter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div></div>
-  <div>
-    <button>+1</button>
-    <button>+2</button>
-    <button>+3</button>
-    <button>+4</button>
-    <button>+5</button>
-
-    <button>-1</button>
-    <button>-2</button>
-    <button>-3</button>
-    <button>-4</button>
-    <button>-5</button>
+  <div class="header">
+    <h1>Smart Counter</h1>
+    <h3>Keep track effortlessly.</h3>
   </div>
+  <div class="container">
+    <div class="counter-display"></div>
+    <div class="discription-text">
+      <p>Decrement</p>
+      <p>Increment</p>
+    </div>
+    <div>
+      <button class="decrement-button" data-digit="1">-1</button>
+      <button class="decrement-button" data-digit="2">-2</button>
+      <button class="decrement-button" data-digit="3">-3</button>
+      <button class="decrement-button" data-digit="4">-4</button>
+      <button class="decrement-button" data-digit="5">-5</button>
+      <button class="reset-button">Reset</button>
+      <button class="increment-button" data-digit="1">+1</button>
+      <button class="increment-button" data-digit="2">+2</button>
+      <button class="increment-button" data-digit="3">+3</button>
+      <button class="increment-button" data-digit="4">+4</button>
+      <button class="increment-button" data-digit="5">+5</button>
+      <div class="statistics">
+        <h2>Statistics</h2>
+        <div>Highest Count: <p class="highest-count"></p></div>
+        <div>Total Clicks: <p class="total-clicks"></p></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

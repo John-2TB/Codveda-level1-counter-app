@@ -1,0 +1,118 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 24px;
+  height: 100%;
+}
+
+.container{
+  background-color: rgb(216, 216, 216);
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.8);
+  transition: 0.3s ease;
+}
+
+.container:hover{
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+}
+
+.counter-display{
+  background: white;
+  height: 120px;
+  width: auto;
+  box-shadow: inset 0 0 10px 2px rgba(0, 0, 0, 0.5);
+  margin-bottom: 16px;
+  font-size: clamp(2rem, 3.5rem, 5rem);
+  font-weight: 600;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.discription-text{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.div:nth-child(3){
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.decrement-button{
+  background: rgb(175, 0, 0);
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.decrement-button:hover{
+  background: rgb(205, 0, 0);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.reset-button{
+  font-size: 1.2rem;
+  font-weight: 600;
+  background: grey;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: 0.3s ease;
+  margin: 0 6px;
+}
+
+.reset-button:hover{
+  background: rgb(165, 165, 165);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.increment-button{
+  background: rgb(0, 0, 175);
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.increment-button:hover{
+  background: rgb(0, 0, 205);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.statistics{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.statistics h2{
+  text-align: center;
+}
+
+.statistics div, .statistics div p{
+  display: inline;
+}
