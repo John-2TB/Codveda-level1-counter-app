@@ -67,6 +67,7 @@ document.addEventListener('click', function(e){
     };
 
     totalClicksDisplay.textContent = stats.totalClicks;
+    highestCountDisplay.textContent = stats.highestCount;
   };
 });
 
@@ -77,4 +78,15 @@ document.addEventListener('click', function(e){
     displayCounter.textContent = currentNumber;
     console.log('Reset button was clicked')
   };
+});
+
+// Reset Statistics Event Listner
+document.addEventListener('click', function(e){
+  if (e.target.classList.contains('reset-statistics-button')){
+    stats.totalClicks = 0;
+    stats.highestCount = 0;
+
+    totalClicksDisplay.textContent = stats.totalClicks;
+    highestCountDisplay.textContent = stats.highestCount;    
+  }
 });
